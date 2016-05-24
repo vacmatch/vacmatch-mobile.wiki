@@ -1,4 +1,3 @@
-## Setup CouchDB remote database
 The first thing you'll need to work in this project is a CouchDB database.
 
 ### Using a Docker image (the easy way)
